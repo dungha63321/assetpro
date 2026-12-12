@@ -1,0 +1,6 @@
+{
+  "name": "AssetPro - Quản lý tài sản doanh nghiệp",
+  "description": "Hệ thống quản lý tài sản doanh nghiệp toàn diện với phân quyền Quản trị viên và Nhân viên, kết nối SQL Server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
