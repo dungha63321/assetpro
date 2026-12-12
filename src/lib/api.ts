@@ -16,8 +16,9 @@ export class ApiError extends Error {
 
 async function request<T>(method: string, path: string, body?: unknown): Promise<T> {
   const headers: Record<string, string> = {
-    'X-Requested-With': 'XMLHttpRequest',
-  };
+  'X-Requested-With': 'XMLHttpRequest',
+  'ngrok-skip-browser-warning': 'true',
+};
   if (body !== undefined) {
     headers['Content-Type'] = 'application/json';
   }
